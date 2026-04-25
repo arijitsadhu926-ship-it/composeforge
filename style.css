@@ -1,0 +1,107 @@
+body{
+font-family:Arial;
+margin:0;
+background:#0f172a;
+color:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:30px 70px;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+padding:100px 20px;
+}
+
+.hero h1{
+font-size:60px;
+max-width:800px;
+margin:auto;
+}
+
+.hero p{
+font-size:22px;
+margin-top:20px;
+}
+
+button{
+background:#3b82f6;
+color:white;
+border:none;
+padding:15px 30px;
+border-radius:12px;
+margin:10px;
+cursor:pointer;
+}
+
+.container{
+max-width:700px;
+margin:80px auto;
+background:#1e293b;
+padding:40px;
+border-radius:20px;
+}
+
+input{
+width:100%;
+padding:15px;
+margin:15px 0;
+border-radius:12px;
+border:none;
+}
+
+pre{
+background:#111827;
+padding:20px;
+border-radius:15px;
+margin-top:30px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+padding:80px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+}
+
+.pricing{
+text-align:center;
+padding:100px 30px;
+}
+
+.plans{
+display:flex;
+justify-content:center;
+gap:30px;
+}
+
+.plan{
+background:#1e293b;
+padding:40px;
+border-radius:20px;
+width:300px;
+}
+
+.featured{
+transform:scale(1.05);
+}
+
+footer{
+text-align:center;
+padding:40px;
+}

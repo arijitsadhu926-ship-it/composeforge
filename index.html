@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>ComposeForge</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<h2>ComposeForge 🚀</h2>
+
+<div>
+<a href="#">Features</a>
+<a href="#">Pricing</a>
+<a href="#">Docs</a>
+</div>
+</nav>
+
+
+<section class="hero">
+
+<h1>
+Generate DevOps Configs In Seconds
+</h1>
+
+<p>
+Free tools for developers and sysadmins.
+Build docker compose files instantly.
+</p>
+
+<button onclick="scrollToTool()">
+Try Free Tool
+</button>
+
+</section>
+
+
+<section id="toolbox" class="container">
+
+<h2>Docker Compose Generator</h2>
+
+<input
+id="appname"
+placeholder="App Name"
+>
+
+<input
+id="port"
+placeholder="Port"
+>
+
+<label>
+<input type="checkbox" id="db">
+Include Database
+</label>
+
+<br><br>
+
+<button onclick="generate()">
+Generate YAML
+</button>
+
+<button onclick="copyYaml()">
+Copy YAML
+</button>
+
+<pre id="output"></pre>
+
+</section>
+
+
+<section class="features">
+
+<div class="card">
+<h3>Instant Configs</h3>
+<p>Generate production configs fast.</p>
+</div>
+
+<div class="card">
+<h3>DevOps Friendly</h3>
+<p>Built for developers and sysadmins.</p>
+</div>
+
+<div class="card">
+<h3>Free Forever</h3>
+<p>Core tools stay free.</p>
+</div>
+
+</section>
+
+
+<section class="pricing">
+
+<h2>Pricing</h2>
+
+<div class="plans">
+
+<div class="plan">
+<h3>Free</h3>
+<h1>$0</h1>
+<p>Basic tools</p>
+</div>
+
+<div class="plan featured">
+<h3>Pro</h3>
+<h1>$9</h1>
+<p>Advanced templates</p>
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+<p>ComposeForge © 2026</p>
+</footer>
+
+
+<script src="app.js"></script>
+
+<script>
+function scrollToTool(){
+document.getElementById('toolbox')
+.scrollIntoView({
+behavior:'smooth'
+})
+}
+</script>
+
+</body>
+</html>

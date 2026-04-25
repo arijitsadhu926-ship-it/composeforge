@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Login</title>
+
+<style>
+body{
+background:#0f172a;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+}
+
+.box{
+background:#1e293b;
+padding:50px;
+border-radius:20px;
+width:400px;
+}
+
+input{
+width:100%;
+padding:15px;
+margin:15px 0;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#2563eb;
+color:white;
+border:none;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+
+<h1 style="color:white">
+Admin Login
+</h1>
+
+<input id="user" placeholder="Username">
+
+<input
+id="pass"
+type="password"
+placeholder="Password"
+>
+
+<button onclick="login()">
+Login
+</button>
+
+</div>
+
+<script>
+
+function login(){
+
+let u=
+document.getElementById('user').value
+
+let p=
+document.getElementById('pass').value
+
+if(
+u=="admin"
+&&
+p=="1234"
+){
+window.location=
+'dashboard.html'
+}
+else{
+alert('Wrong login')
+}
+
+}
+
+</script>
+
+</body>
+</html>
